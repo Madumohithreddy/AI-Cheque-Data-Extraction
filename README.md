@@ -124,8 +124,8 @@ cheque_extraction_advanced/
 ### 1. Clone the repository
 
 ```powershell
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd cheque_extraction_advanced
+git clone https://github.com/Madumohithreddy/AI-Cheque-Data-Extraction.git
+cd AI-Cheque-Data-Extraction
 ```
 
 Replace `YOUR_GITHUB_REPOSITORY_URL` with your actual GitHub repository URL.
