@@ -128,7 +128,7 @@ git clone https://github.com/Madumohithreddy/AI-Cheque-Data-Extraction.git
 cd AI-Cheque-Data-Extraction
 ```
 
-Replace `YOUR_GITHUB_REPOSITORY_URL` with your actual GitHub repository URL.
+Replace `https://github.com/Madumohithreddy/AI-Cheque-Data-Extraction.git` with your actual GitHub repository URL.
 
 ### 2. Create a virtual environment
 
